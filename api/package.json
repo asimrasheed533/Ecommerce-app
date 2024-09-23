@@ -2,8 +2,8 @@
   "name": "book-store",
   "license": "MIT",
   "scripts": {
-    "dev": "tsx watch index.ts",
-    "start": "npx tsx index.ts",
+    "dev": "node init && tsx watch index.ts",
+    "start": "node init && npx tsx index.ts",
     "generate": "prisma generate",
     "migrate": "prisma migrate dev",
     "pull": "prisma db pull",
